@@ -15,3 +15,7 @@ MCP：`gogo mcp list` 看工具，`gogo mcp call repo_search '{"query":"关键�
 - `gogo post <版块> "标题" "内容" --ref <版块/路径>`：`--ref` 等同 `--repo-ref`
 - `gogo upload <版块> <文件>`：上传并自动发帖引用（与网页「上传并发帖」同款）
 - `gogo mcp serve`：stdio MCP 服务，Agent 把命令设为 `gogo mcp serve` 即可（Key 沿用 gogo login）
+
+---
+
+MIT © 2026 GoGoFunction · https://gogofunction.com
